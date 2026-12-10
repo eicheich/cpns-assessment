@@ -1,0 +1,1045 @@
+# PRODUCT REQUIREMENTS DOCUMENT (PRD)
+## LolosASN — AI-Powered CPNS Tryout Platform
+
+**Version:** 1.0  
+**Product type:** EdTech, AI-powered sales landing page  
+**Platform:** Responsive web application  
+**Language:** Bahasa Indonesia  
+**Deployment:** Vercel  
+**Development approach:** MVP, production-oriented prototype
+
+---
+
+## 1. Project Overview
+
+Build a modern, responsive, and functional landing page for selling CPNS preparation and tryout packages in Indonesia.
+
+The primary objective is not merely to create an attractive landing page, but to demonstrate critical thinking in applying Artificial Intelligence to solve real user problems and support business objectives.
+
+AI should be integrated naturally into the customer journey, helping prospective customers understand their learning needs, identify preparation priorities, and choose a suitable tryout package.
+
+The website must feel like a credible Indonesian EdTech startup rather than a generic AI-generated landing page.
+
+## 2. Mandatory Technology Stack
+
+- **Framework:** Next.js with App Router
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Database:** Supabase PostgreSQL
+- **AI Integration:** Gemini API or another configured LLM provider
+- **Icons:** Lucide React
+- **Deployment:** Vercel
+
+Use Next.js Route Handlers for server-side functionality. Do not create a separate backend service.
+
+Keep the architecture modular, maintainable, and easy to extend.
+
+## 3. Product Vision
+
+Make CPNS preparation more accessible, personalized, and affordable through intelligent learning recommendations.
+
+**Primary value proposition:**
+
+"Persiapan lebih terarah. Langkah lebih percaya diri."
+
+**Supporting copy:**
+
+"Kenali kebutuhan belajarmu, temukan strategi persiapan yang tepat, dan pilih paket tryout CPNS sesuai kemampuan, waktu, serta budget-mu."
+
+## 4. Problem Statement
+
+Potential CPNS candidates commonly experience the following problems:
+
+- They do not know where to start preparing.
+- They struggle to identify their strongest and weakest subjects.
+- They have limited preparation time.
+- They are uncertain which tryout package offers suitable value.
+- They hesitate to purchase educational products without understanding their benefits.
+- Existing learning recommendations are often generic and do not account for individual constraints.
+
+The product should address these problems through a combination of clear product communication, personalized recommendations, and transparent pricing.
+
+## 5. Product Objectives
+
+### User Objectives
+
+- Understand the benefits of CPNS tryout preparation.
+- Identify personal learning priorities.
+- Receive actionable study recommendations.
+- Find an appropriate tryout package within a specified budget.
+- Complete a simple purchase-intent flow.
+
+### Business Objectives
+
+- Increase visitor engagement.
+- Reduce purchasing uncertainty.
+- Improve conversion from visitors to prospective customers.
+- Collect anonymous insights into customer learning needs.
+- Establish customer trust through responsible AI recommendations.
+- Avoid unnecessary AI operational costs.
+
+## 6. Target Audience
+
+Primary users:
+
+- Fresh graduates preparing for CPNS selection.
+- University students planning future careers.
+- First-time CPNS applicants.
+- Previous applicants seeking better preparation.
+- Working individuals with limited study time.
+- Budget-conscious learners.
+
+The interface must accommodate users with different levels of technical literacy.
+
+## 7. Design Direction
+
+### 7.1 Visual Identity
+
+Create a premium, modern Indonesian EdTech aesthetic.
+
+Design characteristics:
+
+- Clean and professional.
+- Approachable rather than institutional.
+- Generous whitespace.
+- Strong visual hierarchy.
+- Editorial-quality typography.
+- Purposeful use of visual elements.
+- Subtle borders and shadows.
+- Consistent spacing and alignment.
+
+Avoid:
+
+- Generic AI-generated SaaS templates.
+- Excessive gradients.
+- Excessive glassmorphism.
+- Excessive rounded cards.
+- Unnecessary decorative animations.
+- Excessive use of purple to communicate AI.
+- Emoji as interface icons.
+- Fabricated testimonials, user counts, ratings, or success statistics.
+- Government logos or visual elements implying official government affiliation.
+
+### 7.2 Color System
+
+| Token | Color |
+|---|---|
+| Primary | #2563EB |
+| Primary Dark | #1D4ED8 |
+| Navy | #0F172A |
+| Secondary Text | #64748B |
+| Background | #FFFFFF |
+| Surface | #F8FAFC |
+| Border | #E2E8F0 |
+| Accent | #DBEAFE |
+| Success | #16A34A |
+| Warning | #D97706 |
+
+Use blue as the main brand color, white as the dominant background, and navy for strong typography.
+
+### 7.3 Typography
+
+Use Plus Jakarta Sans or Inter through next/font.
+
+- Hero headline: 52–64px desktop, 36–42px mobile.
+- Section headline: 32–40px desktop.
+- Body text: 16px.
+- Supporting text: 14px.
+- Consistent font weights and line heights.
+
+### 7.4 Layout
+
+- Maximum content width: approximately 1200px.
+- Mobile-first responsive implementation.
+- Consistent section padding.
+- Responsive desktop, tablet, and mobile navigation.
+- Accessible interactive elements.
+- Avoid horizontal overflow.
+
+## 8. Landing Page Structure
+
+### 8.1 Navbar
+
+Include:
+
+- LolosASN wordmark.
+- Beranda.
+- Keunggulan.
+- AI Study Planner.
+- Paket Tryout.
+- FAQ.
+- Primary CTA: "Mulai Persiapan".
+
+Use a sticky navigation bar with a responsive mobile menu.
+
+Navigation links should scroll to their respective sections.
+
+### 8.2 Hero Section
+
+Create a visually compelling two-column layout.
+
+Left content:
+
+Eyebrow:
+"Persiapan CPNS Lebih Personal"
+
+Headline:
+"Persiapan lebih terarah. Langkah lebih percaya diri."
+
+Description:
+"Temukan strategi belajar yang sesuai dengan kebutuhanmu dan persiapkan seleksi CPNS dengan simulasi tryout serta rekomendasi belajar berbasis AI."
+
+Primary CTA:
+"Cek Kesiapan Gratis"
+
+Secondary CTA:
+"Lihat Paket Tryout"
+
+Supporting information:
+"Gratis • Tanpa registrasi • Rekomendasi personal"
+
+Right content:
+
+Build a polished product preview using actual HTML and Tailwind components rather than a static screenshot.
+
+Display an illustrative AI study analysis containing:
+
+- TWK progress indicator.
+- TIU progress indicator.
+- TKP progress indicator.
+- Recommended learning priority.
+- Example daily study plan.
+
+Clearly label all illustrative scores as example data.
+
+### 8.3 Value Proposition Section
+
+Headline:
+"Persiapan CPNS bukan tentang belajar lebih lama, tetapi belajar lebih tepat."
+
+Communicate three product benefits:
+
+1. **Simulasi Tryout CAT**
+   Mengenal pola soal dan format latihan seleksi CPNS.
+
+2. **Evaluasi Kemampuan**
+   Memahami materi yang perlu diprioritaskan berdasarkan hasil latihan.
+
+3. **Rekomendasi Belajar Personal**
+   Mendapatkan strategi belajar sesuai kebutuhan dan waktu yang tersedia.
+
+Use consistent Lucide icons and concise descriptions.
+
+Do not imply that a complete CAT engine is already implemented in this MVP.
+
+### 8.4 AI Study Planner Section
+
+This is the main differentiating feature of the product.
+
+Headline:
+"Bingung harus mulai dari mana?"
+
+Supporting copy:
+"Jawab beberapa pertanyaan singkat dan dapatkan rekomendasi persiapan yang sesuai dengan kebutuhanmu."
+
+Implement an interactive multi-step assessment.
+
+Requirements:
+
+- No login required.
+- Progress indicator.
+- Back and next buttons.
+- Clear selected states.
+- Input validation.
+- Loading state.
+- Error handling.
+- Reset or retake functionality.
+- Responsive layout.
+- Smooth but minimal transitions.
+
+### 8.5 How It Works
+
+Explain the user journey in three steps:
+
+1. Kenali kebutuhanmu.
+2. Dapatkan rekomendasi personal.
+3. Pilih paket dan mulai persiapan.
+
+Use a simple horizontal layout on desktop and vertical layout on mobile.
+
+### 8.6 Pricing Section
+
+Headline:
+"Investasi kecil untuk persiapan yang lebih terarah."
+
+Fetch available packages from Supabase.
+
+Initial demonstration pricing:
+
+| Feature | Basic | Intensive | Premium |
+|---|---|---|---|
+| Price | Rp29.000 | Rp59.000 | Rp99.000 |
+| Tryout packages | 3 | 8 | 15 |
+| Answer explanations | Yes | Yes | Yes |
+| Performance analysis | Basic | Detailed | Detailed |
+| Targeted practice | No | Yes | Yes |
+| Access period | 14 days | 30 days | 60 days |
+
+These packages represent proposed commercial offerings. Full tryout delivery is outside the current MVP.
+
+Each pricing card must include:
+
+- Package name.
+- Price in Indonesian Rupiah.
+- Short description.
+- Feature list.
+- Access duration.
+- Purchase CTA.
+
+When an assessment is completed:
+
+- Highlight the recommended package.
+- Display a personalized recommendation label.
+- Explain why it is recommended.
+- Keep other packages available.
+- Do not pressure the user to purchase a more expensive package.
+
+Do not use fake discounts, countdown timers, or artificial scarcity.
+
+### 8.7 FAQ Section
+
+Implement an accessible accordion.
+
+Suggested questions:
+
+- Apa itu LolosASN?
+- Bagaimana cara mengikuti tryout?
+- Apa saja materi yang tersedia?
+- Bagaimana AI memberikan rekomendasi belajar?
+- Apakah rekomendasi AI menjamin kelulusan CPNS?
+- Apakah saya harus membuat akun?
+- Bagaimana cara memilih paket yang sesuai?
+
+Answers must clearly communicate current prototype limitations where relevant.
+
+### 8.8 Final CTA
+
+Headline:
+"Mulai langkah pertamamu menuju persiapan CPNS yang lebih terarah."
+
+CTA:
+"Cek Kesiapan Gratis"
+
+Provide a clear link back to the assessment section.
+
+### 8.9 Footer
+
+Include:
+
+- Brand name and description.
+- Navigation links.
+- Privacy information.
+- AI transparency information.
+- Copyright.
+
+Disclaimer:
+
+"LolosASN merupakan platform persiapan independen dan tidak berafiliasi dengan BKN atau instansi pemerintah. Rekomendasi AI bersifat edukatif dan tidak menjamin kelulusan seleksi CPNS."
+
+## 9. Core Feature: AI Study Planner
+
+### 9.1 User Input
+
+Collect the following information.
+
+**Question 1 — Experience**
+
+"Apakah kamu pernah mengikuti seleksi CPNS?"
+
+- Belum pernah.
+- Pernah mengikuti seleksi.
+- Sedang aktif mempersiapkan seleksi.
+
+**Question 2 — Learning Priority**
+
+"Materi apa yang menurutmu paling menantang?"
+
+- TWK — Tes Wawasan Kebangsaan.
+- TIU — Tes Intelegensia Umum.
+- TKP — Tes Karakteristik Pribadi.
+- Belum mengetahui kelemahan saya.
+
+**Question 3 — Available Study Time**
+
+"Berapa lama waktu yang bisa kamu luangkan setiap hari?"
+
+- 15 menit.
+- 30 menit.
+- 60 menit.
+- 90 menit.
+
+**Question 4 — Preparation Period**
+
+"Berapa lama target waktu persiapanmu?"
+
+- Kurang dari 2 minggu.
+- 2–4 minggu.
+- 1–2 bulan.
+- Lebih dari 2 bulan.
+
+**Question 5 — Budget**
+
+"Berapa budget yang kamu siapkan untuk tryout?"
+
+- Belum ingin mengeluarkan biaya.
+- Maksimal Rp30.000.
+- Maksimal Rp60.000.
+- Maksimal Rp100.000.
+
+The application must respect users who are not ready to purchase.
+
+### 9.2 Optional Diagnostic Quiz
+
+If development time permits, provide three short practice questions covering TWK, TIU, and TKP.
+
+Requirements:
+
+- Questions and answers should be predefined and reviewed.
+- Scoring must be deterministic.
+- Do not use the LLM to determine correct answers.
+- Provide brief answer explanations.
+- Do not claim that three questions can accurately measure overall CPNS readiness.
+- Treat the results as preliminary learning signals.
+
+This feature is optional and must not block core MVP delivery.
+
+### 9.3 AI Output
+
+After submission, generate a personalized result containing:
+
+1. Preparation profile.
+2. Learning priority.
+3. Personalized learning strategy.
+4. Daily study time allocation.
+5. Seven-day study plan.
+6. Recommended package, if appropriate.
+7. Explanation of the recommendation.
+8. Free preparation alternative.
+9. Relevant limitations and disclaimer.
+
+Example:
+
+**Profil Persiapanmu**
+
+"Kamu sedang membangun fondasi persiapan CPNS dengan waktu belajar terbatas."
+
+**Prioritas Belajar**
+
+TIU — fokus pada kemampuan numerik dan penalaran logis berdasarkan preferensi yang kamu sampaikan.
+
+**Alokasi Belajar Harian**
+
+- TIU: 15 menit.
+- TWK: 10 menit.
+- TKP: 5 menit.
+
+**Rekomendasi Paket**
+
+Basic — Rp29.000.
+
+**Alasan**
+
+"Paket Basic menyediakan latihan awal dengan biaya yang sesuai budget-mu. Kamu dapat mengevaluasi kebutuhan lanjutan setelah menyelesaikan latihan tersebut."
+
+Do not display fabricated readiness percentages or probabilities of passing.
+
+If the user has not completed a diagnostic quiz, explicitly state that recommendations are based on self-reported information.
+
+### 9.4 Result Interface
+
+Design the result as a polished mini-dashboard containing:
+
+- Preparation profile.
+- Priority material.
+- Study time visualization.
+- Daily study plan.
+- Recommended package card.
+- Recommendation explanation.
+- Primary CTA to the recommended package.
+- Secondary CTA to retake the assessment.
+
+Use meaningful visualizations instead of unnecessary charts.
+
+The result should be easy to scan on mobile.
+
+## 10. AI Architecture and Decision-Making
+
+Implement a hybrid architecture combining deterministic business logic and generative AI.
+
+### 10.1 Deterministic Business Logic
+
+The application must control:
+
+- Input validation.
+- Package availability.
+- Package prices.
+- Budget constraints.
+- Package eligibility.
+- Diagnostic scoring, if implemented.
+- Study time totals.
+- Recommendation eligibility.
+
+Package recommendations must be calculated using verified database information.
+
+Select a package based on learning needs, preparation period, available practice time, and budget.
+
+The system must not automatically recommend the most expensive package a user can afford.
+
+Choose the lowest-priced suitable package.
+
+If no package matches the budget or the user selects free preparation, return a free study recommendation.
+
+### 10.2 Generative AI Responsibilities
+
+Use the LLM for:
+
+- Explaining preparation priorities.
+- Personalizing the learning strategy.
+- Generating a seven-day study plan.
+- Explaining the selected package.
+- Producing supportive, actionable language.
+
+The LLM must not control:
+
+- Prices.
+- Package identifiers.
+- Payment status.
+- Official CPNS passing requirements.
+- Diagnostic scores.
+- Claims about probability of passing.
+
+Use structured JSON responses and validate the response schema before rendering.
+
+### 10.3 AI System Prompt
+
+Use the following as the basis for the server-side system instruction:
+
+"You are an educational preparation assistant specializing in Indonesian CPNS learning strategies.
+
+Your responsibility is to generate practical, personalized, and affordable study recommendations based only on validated user information provided by the application.
+
+The application has already determined package eligibility, pricing, learning priorities, and the selected package.
+
+Do not invent package names, prices, official requirements, examination dates, scores, statistics, or success probabilities.
+
+Respect the user's available time and financial constraints. Never pressure the user to purchase.
+
+Do not guarantee CPNS acceptance.
+
+If information is insufficient, explicitly communicate uncertainty.
+
+Provide actionable recommendations in concise, natural Bahasa Indonesia.
+
+Return only valid JSON matching the required output schema."
+
+### 10.4 AI Output Contract
+
+Expected structured response:
+
+```json
+{
+  "profile_summary": "string",
+  "learning_priority_explanation": "string",
+  "study_strategy": "string",
+  "weekly_plan": [
+    {
+      "day": 1,
+      "focus": "TIU",
+      "activity": "string",
+      "duration_minutes": 30
+    }
+  ],
+  "recommendation_explanation": "string",
+  "free_alternative": "string",
+  "disclaimer": "string"
+}
+```
+
+Validate that:
+
+- The weekly plan contains seven days.
+- Daily durations do not exceed the user's available study time.
+- Required fields exist.
+- Generated content is safe to render as plain text.
+- Package information is taken from the application, not generated by AI.
+
+### 10.5 Fallback Strategy
+
+If the AI service fails, times out, returns invalid JSON, or is not configured:
+
+- Use deterministic study-plan templates.
+- Preserve package recommendations.
+- Allow the user to complete the journey.
+- Clearly label the result as a standard system-generated recommendation.
+- Do not falsely claim that a fallback response was generated by AI.
+
+The website must remain functional without an available LLM API.
+
+## 11. Non-Technical AI Considerations
+
+### Customer Trust
+
+Explain why a package is recommended and which user-provided information contributed to the recommendation.
+
+### Responsible Monetization
+
+Do not exploit fear of failing CPNS selection.
+
+Recommend products based on suitability rather than maximizing revenue per customer.
+
+### Financial Accessibility
+
+Provide free preparation alternatives when users cannot afford available packages.
+
+### Transparency
+
+Clearly distinguish between:
+
+- User-provided preferences.
+- Deterministic assessment results.
+- AI-generated study recommendations.
+- Illustrative product data.
+
+### Privacy
+
+Do not request:
+
+- NIK.
+- Government documents.
+- Full legal name.
+- Sensitive personal information.
+
+The assessment must be anonymous.
+
+Only collect email when users voluntarily submit purchase interest.
+
+### Operational Efficiency
+
+- Call the LLM only when an assessment is completed.
+- Do not make AI requests during every interaction.
+- Apply request limits and reasonable timeouts.
+- Limit prompt and output lengths.
+- Avoid unnecessary personal information in AI requests.
+
+## 12. Database Design
+
+Use Supabase PostgreSQL.
+
+### Table: packages
+
+| Column | Type |
+|---|---|
+| id | UUID, primary key |
+| slug | TEXT, unique |
+| name | TEXT |
+| description | TEXT |
+| price | INTEGER |
+| tryout_count | INTEGER |
+| access_days | INTEGER |
+| features | JSONB |
+| is_active | BOOLEAN |
+| created_at | TIMESTAMPTZ |
+
+Seed the database with Basic, Intensive, and Premium packages.
+
+### Table: assessments
+
+| Column | Type |
+|---|---|
+| id | UUID, primary key |
+| experience | TEXT |
+| learning_priority | TEXT |
+| daily_study_minutes | INTEGER |
+| preparation_period | TEXT |
+| budget | INTEGER |
+| diagnostic_scores | JSONB, nullable |
+| recommended_package_id | UUID, nullable foreign key |
+| ai_result | JSONB |
+| generation_method | TEXT |
+| created_at | TIMESTAMPTZ |
+
+Valid generation methods:
+
+- ai
+- fallback
+
+### Table: orders
+
+| Column | Type |
+|---|---|
+| id | UUID, primary key |
+| package_id | UUID, foreign key |
+| assessment_id | UUID, nullable foreign key |
+| email | TEXT |
+| amount | INTEGER |
+| status | TEXT |
+| created_at | TIMESTAMPTZ |
+
+Default status: pending.
+
+This table represents purchase intent, not verified payment transactions.
+
+## 13. Database Security
+
+Enable Row Level Security on all tables.
+
+Requirements:
+
+- Public users can read active package information.
+- Assessment records cannot be publicly listed or retrieved.
+- Order records cannot be publicly listed or retrieved.
+- Assessment and order creation must pass through validated server endpoints.
+- Keep the Supabase service-role key exclusively on the server.
+- Never expose the LLM API key to client-side code.
+- Validate submitted package IDs.
+- Retrieve prices from Supabase rather than trusting client-provided prices.
+- Avoid logging sensitive user information.
+
+Provide a SQL migration file containing table definitions, seed data, and security policies.
+
+## 14. API Requirements
+
+### GET /api/packages
+
+Return active packages ordered by price.
+
+Alternatively, fetch packages directly in a Next.js Server Component.
+
+### POST /api/assessment
+
+Responsibilities:
+
+1. Validate submitted assessment data.
+2. Retrieve active packages.
+3. Calculate deterministic recommendations.
+4. Generate personalized content through the LLM.
+5. Validate the AI response.
+6. Use fallback logic when necessary.
+7. Save assessment results to Supabase.
+8. Return a structured assessment result.
+
+Implement input validation using Zod or equivalent.
+
+### POST /api/orders
+
+Responsibilities:
+
+1. Validate email and package ID.
+2. Retrieve the selected active package.
+3. Calculate the amount using database pricing.
+4. Save purchase intent to Supabase.
+5. Return confirmation.
+
+No real payment processing is required.
+
+## 15. Checkout Experience
+
+When a user selects a package, open a lightweight checkout modal.
+
+Display:
+
+- Selected package.
+- Package benefits.
+- Total price.
+- Email input.
+- Purchase-intent confirmation button.
+
+CTA:
+"Lanjutkan Pemesanan"
+
+After successful submission:
+
+"Minat pemesananmu berhasil dicatat."
+
+Clearly communicate that this is a demonstration checkout and no payment has been processed.
+
+Do not request credit card information, bank credentials, or payment details.
+
+Include loading, validation, success, and error states.
+
+## 16. User Flow
+
+Primary journey:
+
+Landing Page → AI Study Planner → Assessment → Personalized Result → Recommended Package → Checkout → Confirmation
+
+Alternative journey:
+
+Landing Page → Pricing → Select Package → Checkout → Confirmation
+
+Free preparation journey:
+
+Landing Page → Assessment → Free Study Plan → Continue Exploring
+
+The assessment must not be a mandatory prerequisite for viewing or selecting packages.
+
+## 17. Project Structure
+
+```text
+lolos-asn/
+├── app/
+│   ├── api/
+│   │   ├── assessment/route.ts
+│   │   └── orders/route.ts
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── globals.css
+├── components/
+│   ├── layout/
+│   │   ├── navbar.tsx
+│   │   └── footer.tsx
+│   ├── landing/
+│   │   ├── hero.tsx
+│   │   ├── benefits.tsx
+│   │   ├── how-it-works.tsx
+│   │   ├── pricing.tsx
+│   │   ├── faq.tsx
+│   │   └── final-cta.tsx
+│   ├── assessment/
+│   │   ├── assessment-form.tsx
+│   │   ├── assessment-result.tsx
+│   │   └── assessment-progress.tsx
+│   ├── checkout/
+│   │   └── checkout-modal.tsx
+│   └── ui/
+├── lib/
+│   ├── supabase/
+│   │   ├── client.ts
+│   │   └── server.ts
+│   ├── ai.ts
+│   ├── recommendation.ts
+│   ├── fallback.ts
+│   └── validation.ts
+├── types/
+│   └── index.ts
+├── supabase/
+│   └── schema.sql
+├── .env.example
+└── README.md
+```
+
+Adjust the structure where necessary while maintaining separation of concerns.
+
+Prefer Server Components by default. Use Client Components only for interactive functionality.
+
+## 18. Environment Variables
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+SUPABASE_SERVICE_ROLE_KEY=
+GEMINI_API_KEY=
+GEMINI_MODEL=
+```
+
+Provide an `.env.example` file.
+
+Do not commit actual credentials.
+
+Use an actively supported AI model configurable through environment variables rather than hardcoding an outdated model.
+
+## 19. Non-Functional Requirements
+
+### Performance
+
+- Minimize unnecessary client-side JavaScript.
+- Use optimized fonts and images.
+- Avoid excessive dependencies.
+- Prevent layout shifts.
+- Do not block initial page rendering on AI requests.
+
+### Accessibility
+
+- Semantic HTML.
+- Keyboard navigation.
+- Visible focus indicators.
+- Accessible modal and accordion behavior.
+- Appropriate color contrast.
+- Form labels and understandable error messages.
+- Respect reduced-motion preferences.
+
+### SEO
+
+- Next.js metadata.
+- Descriptive page title.
+- Indonesian meta description.
+- Open Graph metadata.
+- Semantic heading structure.
+- Appropriate product information.
+- No misleading review or rating structured data.
+
+### Reliability
+
+- Loading states for asynchronous operations.
+- Clear error messages.
+- AI fallback mechanism.
+- Duplicate submission prevention.
+- No broken buttons or navigation links.
+- Graceful handling of unavailable database connections.
+
+## 20. Business Success Metrics
+
+Define metrics that could be tracked in a future production version:
+
+- Assessment start rate.
+- Assessment completion rate.
+- Recommendation-to-package click rate.
+- Purchase-intent conversion rate.
+- Average AI response latency.
+- AI fallback rate.
+- AI cost per completed assessment.
+- Recommended package distribution.
+
+Do not display fabricated analytics or claim that conversion has improved without measured evidence.
+
+## 21. Acceptance Criteria
+
+### Landing Page
+
+- Responsive and visually consistent.
+- All navigation and CTAs work.
+- Product information is clearly communicated.
+- All interface copy is in Bahasa Indonesia.
+
+### Supabase
+
+- Packages are retrieved from the database.
+- Completed assessments are persisted.
+- Purchase intent is persisted if checkout is implemented.
+- Security policies prevent unauthorized access.
+
+### AI
+
+- A configured LLM generates genuine personalized study recommendations.
+- The result reflects the user's available time and learning priorities.
+- Package selection respects budget constraints.
+- The system provides free recommendations when appropriate.
+- The application does not fabricate readiness scores.
+- AI failures trigger an explicitly labeled fallback.
+
+### Testing
+
+Verify at minimum:
+
+- First-time applicant with low budget.
+- Experienced applicant with limited study time.
+- User with zero budget.
+- User who does not know their weakest subject.
+- AI API failure.
+- Invalid assessment submission.
+- Invalid checkout email.
+- Mobile layout.
+- Production build.
+
+### Deployment
+
+- `npm run build` succeeds.
+- No critical TypeScript errors.
+- No exposed secrets.
+- Ready for Vercel deployment.
+- README contains setup and deployment instructions.
+
+## 22. Scope and Priorities
+
+### P0 — Must Have
+
+- High-quality responsive landing page.
+- Supabase database integration.
+- Functional package pricing.
+- Interactive assessment.
+- AI-powered personalized study recommendations.
+- Deterministic package recommendation.
+- AI fallback handling.
+- Vercel deployment readiness.
+
+### P1 — Should Have
+
+- Checkout simulation.
+- Purchase-intent persistence.
+- Personalized pricing card highlights.
+- Loading skeletons.
+- Microinteractions.
+- SEO metadata.
+
+### P2 — Nice to Have
+
+- Three-question diagnostic quiz.
+- Additional study plan visualizations.
+- Basic anonymous analytics events.
+
+### Out of Scope
+
+- Full authentication system.
+- Admin dashboard.
+- Real payment gateway.
+- Full CAT examination engine.
+- Large question bank.
+- Leaderboard.
+- Subscription management.
+- Custom machine learning model training.
+- Government API integration.
+
+## 23. Implementation Instructions for Antigravity
+
+Act as a senior full-stack engineer, product designer, and AI product engineer.
+
+Implement this application with the following priorities:
+
+1. Inspect the existing workspace and preserve relevant existing configuration.
+2. Initialize the mandatory stack if the project is empty.
+3. Establish a consistent visual design system.
+4. Build the complete landing page.
+5. Create Supabase schema, seed data, and security policies.
+6. Implement the assessment and deterministic recommendation engine.
+7. Integrate the LLM using validated structured outputs.
+8. Implement fallback logic.
+9. Connect the result interface to pricing.
+10. Implement purchase-intent checkout if time permits.
+11. Test critical user journeys.
+12. Run linting, type checking, and production build.
+13. Prepare deployment instructions.
+
+Make reasonable implementation decisions independently.
+
+Do not spend excessive time on planning, documentation, or optional functionality.
+
+Do not replace genuine integrations with hardcoded mock implementations and present them as functional.
+
+If credentials are unavailable, prepare the complete integration and explicitly identify which environment variables or configuration steps require developer input.
+
+Prioritize an attractive, functional, deployable MVP over architectural complexity.
+
+Do not leave non-functional CTAs, placeholder sections, unfinished layouts, or unnecessary TODOs in the final interface.
+
+Do not introduce additional services unless essential.
+
+## 24. Final Deliverables
+
+- Complete Next.js source code.
+- Responsive landing page.
+- Functional assessment and recommendation engine.
+- LLM integration.
+- Supabase integration.
+- SQL migration and seed file.
+- Environment variable template.
+- README with local setup and deployment instructions.
+- Verified production build.
+- Vercel deployment-ready application.
+
+## 25. Definition of Success
+
+The finished product must demonstrate that AI is not merely an additional feature, but a thoughtfully designed component of the customer acquisition and decision-making journey.
+
+The product should communicate strong technical implementation, user-centered design, responsible monetization, cost awareness, transparency, and practical business reasoning.
+
+The final experience should feel like a credible, polished Indonesian EdTech product.
